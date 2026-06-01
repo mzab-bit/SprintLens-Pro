@@ -27,7 +27,7 @@ Clone the project locally and execute it directly from your terminal workspace e
 
 ```bash
 # Clone the repository
-git clone [https://github.com/YOUR_USERNAME/SprintLens-Pro.git](https://github.com/YOUR_USERNAME/SprintLens-Pro.git)
+git clone [https://github.com/mzab-bit/SprintLens-Pro.git](https://mzab-bit.github.io/SprintLens-Pro/)
 
 # Move into the folder
 cd SprintLens-Pro
